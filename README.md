@@ -2,7 +2,9 @@
 
 **University of Calgary**
 
-A sample of assignments and final projects that demonstrate my knowledge and proficiency in the Master of Data Science and Analytics program, completed with a 3.8/4 GPA.
+A sample of assignments, final projects, and professional dashboard work completed during my Master of Data Science and Analytics (3.8/4 GPA).
+
+**Skills:** Power BI · DAX · Power Query · Data Warehousing · API Integration · Data Modelling · Automated Reporting
 
 ---
 
@@ -25,6 +27,12 @@ Additional pages break the data down by site and cost centre, product category a
 
 ---
 
+## Logistics Reporting Suite (API Data)
+
+**Data pipeline:** Route and delivery data came from an external logistics platform outside the company's systems. The data is pulled through the platform's API into the company data warehouse, where a dedicated reporting table was built for Power BI to connect to. The pipeline refreshes automatically every day, so operations managers always work from current data to flag drivers for follow-up and investigate large discrepancies between planned and actual performance.
+
+---
+
 ### Logistics Driver Duration Report
 
 A Power BI report offering a detailed view of driver route duration performance. It compares planned versus actual route times, highlights duration variances, and summarizes key measures such as total routes, average actual hours, average minutes per stop, and time saved or lost against plan.
@@ -42,6 +50,16 @@ A Power BI report that identifies drivers with repeated schedule or route-durati
 The report classifies drivers into **watch** and **chronic** performance categories, provides route-level details for follow-up, and includes an eight-week trend view showing whether outlier patterns are improving, worsening, or recurring. Interactive filters allow analysis by date, route code, and driver.
 
 ![Logistics Driver Performance Watchlist](./images/Sample_Logistics_Performance%20Watchlist%20Tab.png)
+
+---
+
+### Logistics Delivery Service Performance
+
+A Power BI report tracking stop completion and on-time delivery by driver. It summarizes total stops, active drivers, completion rate, service success rate (stops delivered early or on time), and the number of drivers falling below a 50% service target.
+
+Visuals break down stop status (completed, arrived, unknown), delivery timing (early, on time, late), and the distribution of drivers by on-time rate, with per-driver charts measured against the service target. A driver-level summary table flags drivers below the on-time threshold. Filters allow analysis by reporting period, route code, and driver.
+
+![Logistics Delivery Service Performance](./images/Sample%20Co%20Delivery%20Service%20Performance.png)
 
 ---
 
