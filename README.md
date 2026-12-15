@@ -1,16 +1,18 @@
-# Master of Data Science & Professional Experience Portfolio
+# Data Science Portfolio: Professional Experience & Master's Coursework
 
-**University of Calgary**
+**Master of Data Science and Analytics, University of Calgary (3.8/4 GPA)**
 
-A sample of assignments, final projects, and professional dashboard work completed during my Master of Data Science and Analytics (3.8/4 GPA).
+This portfolio has two parts:
+- **Professional Experience:** Power BI dashboards and data pipelines I built in my role at work.
+- **Academic Work:** assignments and final projects from my Master of Data Science and Analytics program.
 
 **Skills:** Power BI · DAX · Power Query · Data Warehousing · API Integration · Data Modelling · Automated Reporting
 
 ---
 
-## Dashboard Samples (Power BI)
+## Professional Experience: Power BI Dashboards
 
-Below are examples of dashboard work developed in Power BI. Dashboard screenshots can be found in the [Images](./images) folder within this repository.
+The following dashboards were built through my employment for business clients, separate from my Master's coursework. Screenshots can be found in the [Images](./images) folder within this repository.
 
 > ⚠️ **IMPORTANT:**
 > *All data shown in screenshots has been modified (including potential identifiers) to protect client privacy.*
